@@ -1,0 +1,14 @@
+{
+  "format": "casafin-enc",
+  "v": 1,
+  "updatedAt": 1796657227468,
+  "kdf": {
+    "name": "PBKDF2",
+    "hash": "SHA-256",
+    "iter": 250000,
+    "salt": "jx/SfK7XVe7/DeMx/POp8A=="
+  },
+  "iv": "9Dq4OLD0L/aqxpKs",
+  "data": "Pa/u5do9wDZ0Icdo/5dT71iHhUTKJpPyClW/OuvUXMACaR8wEFXU8vC+VpedW25L+MLQnNOCMKFZD0mK0LSAVf5idWuXVN6M0SXRFOu8PNr2ehDJIvD3E4P7l2f+TH8SQIh2DzAg1Io9Sol5rqzaMLdLVEMIxLfkedOwE5E9ZsmQzchd2w9vvWlB0i46j4hY/dU95Th1zc3uupci0FU9uRgR4Eka3PBpPvCFGdxhJlQFz+rdE+mqsqDtKETGuAMoBZwKvDKE",
+  "wv": "d4cb94beacbd51db513c3dc97401539cf8f5d456534db55978a914566aed9706"
+}
